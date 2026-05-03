@@ -1,8 +1,26 @@
 {
-  "name": "Zin&小红",
-  "description": "A British English learning platform for mastering pronunciation, vocabulary, and conversation with AI-powered feedback.",
-  "requestFramePermissions": [
-    "microphone"
-  ],
-  "majorCapabilities": []
+  "compilerOptions": {
+    "target": "ES2022",
+    "experimentalDecorators": true,
+    "useDefineForClassFields": false,
+    "module": "ESNext",
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "allowJs": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+    },
+    "allowImportingTsExtensions": true,
+    "noEmit": true
+  }
 }
