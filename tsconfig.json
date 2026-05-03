@@ -1,0 +1,8 @@
+{
+  "name": "Zin&小红",
+  "description": "A British English learning platform for mastering pronunciation, vocabulary, and conversation with AI-powered feedback.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
